@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Expo Agent DevTools",
+  "version": "1.0.0",
+  "description": "Adds a DevTools panel for Expo Agent staging and production, and selects it when DevTools opens on those sites.",
+  "minimum_chrome_version": "140",
+  "devtools_page": "devtools.html",
+  "permissions": ["tabs"],
+  "host_permissions": [
+    "https://agent--staging.expo.app/*",
+    "https://agent.expo.dev/*"
+  ],
+  "action": {
+    "default_title": "Expo Agent DevTools",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/panel-icon.png",
+      "32": "assets/panel-icon.png",
+      "48": "assets/panel-icon.png",
+      "128": "assets/panel-icon.png"
+    }
+  }
+}
